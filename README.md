@@ -14,7 +14,7 @@ Contact me here:
 
 - 👯 Open to collaborate on projects.
 - 🔭 Looking for my first professional software developer role.
-- 📖 Currently improving my English.
+- 📖 Currently improving my English (B2).
 
 
 
