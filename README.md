@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/deverick1/deverick1/main/header.svg" alt="Hi, I am Erick Marangoni" width="100%" />
+<img src="https://raw.githubusercontent.com/deverick1/deverick1/main/gemini-svg.svg" alt="Hi, I am Erick Marangoni" width="100%" />
 
 ---
 
