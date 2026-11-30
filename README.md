@@ -14,7 +14,7 @@
 
 **Projects and fun experiments**
 
-- [MZ Sublimaciones](https://github.com/deverick1/mzsublimaciones) - [Custom web platform, e-commerce and order management system for a sublimation business] — Used [Java, Spring Boot, SQL].
+- [MZ Sublimaciones](https://github.com/deverick1/mzsublimaciones) - Custom web platform, e-commerce and order management system for a sublimation business — Used Java, Spring Boot, SQL.
 - [De la Cabeza Peluquería](https://github.com/deverick1/delacabeza-peluqueria) - Appointment scheduling and management web platform for a hair salon, streamlining client bookings, services, and daily operations — Used Java, Spring Boot, PostgreSQL, React.
 
 **Education**
@@ -24,4 +24,12 @@
 
 **Socials**
 
-[LinkedIn/erick-marangoni](https://linkedin.com/in/erick-marangoni) · [X/ErickDev](https://x.com/erick1630161)
+<p align="left">
+  <a href="https://linkedin.com/in/erick-marangoni" target="_blank" rel="noreferrer">
+    <img src="https://api.iconify.design/bi/linkedin.svg?color=%237d8590" width="22" height="22" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/erick1630161" target="_blank" rel="noreferrer">
+    <img src="https://api.iconify.design/bi/twitter-x.svg?color=%237d8590" width="22" height="22" alt="X" />
+  </a>
+</p>
