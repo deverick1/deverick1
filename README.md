@@ -1,23 +1,27 @@
-## Hello World  <img src="https://raw.githubusercontent.com/aemmadi/aemmadi/master/wave.gif" width="30px"> It's Erick!
+<img src="./header.svg" alt="Hi, I am Erick Marangoni" width="100%" />
 
-Hello there! my name is Erick and I'm from Argentina.
-I'm a Full Stack Developer. I'm passionate about technology and always open to collaborating on innovative projects and ideas. 
+---
 
+- 👨🏻‍💻 He/Him 📍 Living in Argentina
+- I work as a full-stack software engineer with a strong backend focus. Mostly using Java and Spring Boot, while easily adapting to whatever stack the system requires.
+- Interested in Backend Architecture, Systems Design, Operational Tooling and AI-assisted development workflows.
+- Wanna catch-up? Connect with me at [linkedin.com/in/erick-marangoni](https://linkedin.com/in/erick-marangoni)
+- General mails at [marangonierick056@gmail.com](mailto:marangonierick056@gmail.com)
 
-Contact me here:
+**Work experience**
 
-[![Linkedin Badge](https://img.shields.io/badge/-LINKEDIN-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/khushi321/)](https://www.linkedin.com/in/erick-marangoni-647574236/)
-[![Gmail Badge](https://img.shields.io/badge/-marangonierick056@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:marangonierick056@gmail.com)](mailto:marangonierick056@gmail.com)
+- Freelance Software Engineer — Currently working on freelance projects and developing custom software solutions for clients in my province.
 
+**Projects and fun experiments**
 
-## What i'm Up To
+- [MZ Sublimaciones](https://github.com/deverick1/mzsublimaciones) - [Custom web platform, e-commerce and order management system for a sublimation business] — Used [Java, Spring Boot, SQL].
+- [De la Cabeza Peluquería](https://github.com/deverick1/delacabeza-peluqueria) - Appointment scheduling and management web platform for a hair salon, streamlining client bookings, services, and daily operations — Used Java, Spring Boot, PostgreSQL, React.
 
-- 👯 Open to collaborate on projects.
-- 🔭 Looking for my first professional software developer role.
-- 📖 Currently improving my English (B2).
+**Education**
 
+- Associate Degree in Software Development — Instituto Superior Nueva Generación (UEGP N° 175), Graduating in 2026.
+- B.S. in Information Systems Engineering — Universidad Tecnológica Nacional (UTN FRRE), Starting 2027.
 
+**Socials**
 
-## Languages and Tools
-
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=java,mysql,spring,bash,git,&perline=3)
+[LinkedIn/erick-marangoni](https://linkedin.com/in/erick-marangoni) · [X/ErickDev](https://x.com/erick1630161)
