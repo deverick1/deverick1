@@ -33,3 +33,9 @@
     <img src="https://api.iconify.design/bi/twitter-x.svg?color=%237d8590" width="22" height="22" alt="X" />
   </a>
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./header-light.svg">
+  <img alt="Hi, I am Erick Marangoni." src="./header-dark.svg">
+</picture>
