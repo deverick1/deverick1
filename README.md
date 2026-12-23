@@ -16,6 +16,7 @@
 
 - [MZ Sublimaciones](https://github.com/deverick1/mzsublimaciones) - Custom web platform, e-commerce and order management system for a sublimation business — Used Java, Spring Boot, SQL.
 - [De la Cabeza Peluquería](https://github.com/deverick1/delacabeza-peluqueria) - Appointment scheduling and management web platform for a hair salon, streamlining client bookings, services, and daily operations — Used Java, Spring Boot, PostgreSQL, React.
+- [LearnUTN](https://github.com/deverick1/learnutn) - A non-profit, LeetCode-style student platform for Algorithms and Data Structures (ISI, UTN-FRRe). It lets you write, test, and grade real exercises from the practical assignments workbook in the course's pseudocode, complete with syntax highlighting, live error checking, an interactive console and a global leaderboard.
 
 **Education**
 
